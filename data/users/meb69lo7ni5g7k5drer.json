@@ -1,0 +1,12 @@
+{
+  "email": "garwmishra@gmail.com",
+  "password": "Mishra789@#",
+  "name": "Admin User",
+  "role": "admin",
+  "plan": "enterprise",
+  "isActive": true,
+  "id": "meb69lo7ni5g7k5drer",
+  "apiKeys": [],
+  "createdAt": "2025-08-14T09:03:36.439Z",
+  "updatedAt": "2025-08-14T09:03:36.439Z"
+}
